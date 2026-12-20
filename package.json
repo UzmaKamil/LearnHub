@@ -1,0 +1,12 @@
+{
+  "name": "learnhub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LearnHub, a MERN stack learning management system",
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend --include=dev",
+    "build": "npm run install-all && npm run build --prefix frontend",
+    "start": "npm start --prefix backend"
+  }
+}
